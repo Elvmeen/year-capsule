@@ -7,7 +7,7 @@ import { createHash } from "node:crypto";
 const YEAR = 2026;
 const FROM = `${YEAR}-01-01T00:00:00Z`;
 const TO = `${YEAR}-12-31T23:59:59Z`;
-// DEV posts are omitted unless the account is explicitly verified.\nconst DEV_USER = "";
+// No DEV account is configured. Posts remain empty until the user's account is verified.
 
 const gh = (args) => JSON.parse(execFileSync("gh", args, { encoding: "utf8", maxBuffer: 64 << 20 }));
 
@@ -50,13 +50,8 @@ const repos = gh(["api", "--paginate", "--slurp", "/user/repos?visibility=public
   .filter((r) => r.commits > 0)
   .sort((a, b) => b.commits - a.commits || a.name.localeCompare(b.name));
 
-// Public DEV posts published this year.
-const res = await fetch(`https://dev.to/api/articles?username=${DEV_USER}&per_page=100`);
-if (!res.ok) throw new Error(`DEV API ${res.status}`);
-const posts = (await res.json())
-  .filter((a) => a.published_at?.startsWith(String(YEAR)))
-  .map((a) => ({ title: a.title, url: a.url, date: a.published_at.slice(0, 10) }))
-  .sort((a, b) => a.date.localeCompare(b.date));
+// No third-party publishing account is configured or included.
+const posts = [];
 
 const curated = JSON.parse(readFileSync(new URL("../data/curated.json", import.meta.url), "utf8"));
 
