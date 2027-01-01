@@ -1558,17 +1558,6 @@
   ],
   "milestones": [],
   "privateWorkNote": "This recap counts verified public commits in the selected repositories. Private GitHub contribution totals and unverified activity are not included.",
-  "ciniki": {
-    "tagline": "",
-    "story": "",
-    "stats": [],
-    "txs": []
-  },
-  "ohun": {
-    "models": [],
-    "languages": [],
-    "note": ""
-  },
   "profile": {
     "name": "Aminu Muhammad",
     "username": "Elvmeen",
