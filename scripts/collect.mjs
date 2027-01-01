@@ -7,7 +7,7 @@ import { createHash } from "node:crypto";
 const YEAR = 2026;
 const FROM = `${YEAR}-01-01T00:00:00Z`;
 const TO = `${YEAR}-12-31T23:59:59Z`;
-const DEV_USER = "devfolaranmi";
+// DEV posts are omitted unless the account is explicitly verified.\nconst DEV_USER = "";
 
 const gh = (args) => JSON.parse(execFileSync("gh", args, { encoding: "utf8", maxBuffer: 64 << 20 }));
 
