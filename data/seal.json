@@ -1,0 +1,9 @@
+{
+ "signature": "48vnwDhMr9pDsf1Bnm8g149dcDWiKosxm6FZ9mk3HpZJK4RPyQKFJUkz5uQQQxmVyVgreEFqxYFMaBnYgRvnjbFN",
+ "slot": 488299892,
+ "hash": "9cc7a052972f9140db6ed5fd58d7ac5e1aee8d371c36722e9fd9ab3897637069",
+ "sealer": "FNPvviki7khRxVTEoY3wCvZEZ1dE7VKNtgjZsWbJNkcd",
+ "cluster": "mainnet-beta",
+ "rpc": "https://useciniki.com/api/rpc",
+ "sealedAt": "2026-12-31T18:51:12.000Z"
+}

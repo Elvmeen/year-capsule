@@ -1,0 +1,284 @@
+{
+ "ohun": {
+  "note": "EER (equal error rate), lower is better. All three released models re-scored on the same 23,585 test clips. * = language not in training.",
+  "models": [
+   {
+    "name": "ohun-001",
+    "released": "2026-12-08",
+    "clean": 26.1,
+    "phone": 39.1
+   },
+   {
+    "name": "ohun-002",
+    "released": "2026-12-13",
+    "clean": 9.8,
+    "phone": 13.5
+   },
+   {
+    "name": "ohun-003.1",
+    "released": "2026-12-21",
+    "clean": 2.8,
+    "phone": 6.1
+   }
+  ],
+  "languages": [
+   {
+    "lang": "Nigerian Pidgin",
+    "ohun-001": [
+     18.1,
+     32.4
+    ],
+    "ohun-002": [
+     6.2,
+     9.5
+    ],
+    "ohun-003.1": [
+     0.9,
+     3.8
+    ]
+   },
+   {
+    "lang": "Igbo",
+    "ohun-001": [
+     25.3,
+     35.4
+    ],
+    "ohun-002": [
+     6.3,
+     10.7
+    ],
+    "ohun-003.1": [
+     0.6,
+     4.4
+    ]
+   },
+   {
+    "lang": "Yoruba",
+    "ohun-001": [
+     27.2,
+     42.0
+    ],
+    "ohun-002": [
+     7.5,
+     11.2
+    ],
+    "ohun-003.1": [
+     1.2,
+     5.0
+    ]
+   },
+   {
+    "lang": "English",
+    "ohun-001": [
+     25.0,
+     38.6
+    ],
+    "ohun-002": [
+     10.2,
+     14.4
+    ],
+    "ohun-003.1": [
+     3.6,
+     7.0
+    ]
+   },
+   {
+    "lang": "Hausa",
+    "ohun-001": [
+     22.7,
+     35.1
+    ],
+    "ohun-002": [
+     12.5,
+     14.4
+    ],
+    "ohun-003.1": [
+     1.9,
+     6.8
+    ]
+   },
+   {
+    "lang": "Amharic*",
+    "ohun-001": [
+     36.7,
+     40.0
+    ],
+    "ohun-002": [
+     10.2,
+     9.9
+    ],
+    "ohun-003.1": [
+     0.5,
+     3.9
+    ]
+   },
+   {
+    "lang": "Zulu*",
+    "ohun-001": [
+     38.3,
+     46.2
+    ],
+    "ohun-002": [
+     10.3,
+     13.0
+    ],
+    "ohun-003.1": [
+     0.7,
+     3.6
+    ]
+   },
+   {
+    "lang": "Swahili*",
+    "ohun-001": [
+     38.0,
+     43.9
+    ],
+    "ohun-002": [
+     15.3,
+     17.2
+    ],
+    "ohun-003.1": [
+     1.9,
+     7.7
+    ]
+   }
+  ]
+ },
+ "privateWorkNote": "Most of my year went into client and company products I can't name. They show up here only as counts.",
+ "projects": [
+  {
+   "name": "Ciniki",
+   "tag": "Solana",
+   "url": "https://useciniki.com",
+   "repo": "https://github.com/fohlarbee/ciniki",
+   "blurb": "An AI agent for Solana DeFi. Swaps through Jupiter, staking, lending and DCA from plain chat, and it never holds your keys. Live on mainnet."
+  },
+  {
+   "name": "Ohùn",
+   "tag": "Voice AI",
+   "url": "https://getohun.com",
+   "repo": "",
+   "blurb": "Deepfake voice detection for English, Nigerian Pidgin, Yoruba, Igbo and Hausa. Three released models in December, each warm-started from the last."
+  },
+  {
+   "name": "Skill Passport",
+   "tag": "Security",
+   "url": "",
+   "repo": "https://github.com/fohlarbee/skill-passport",
+   "blurb": "A zero-dependency CLI that audits OpenClaw skills inside a sandbox before you trust them. My OpenClaw Challenge entry."
+  },
+  {
+   "name": "TrailGuard",
+   "tag": "Fintech",
+   "url": "",
+   "repo": "https://github.com/fohlarbee/trailguard",
+   "blurb": "Traces fraud trails across bank transfers, with a simulator to generate cases and a scorer to rank them."
+  },
+  {
+   "name": "weighttrack",
+   "tag": "Bot",
+   "url": "",
+   "repo": "https://github.com/fohlarbee/weighttrack",
+   "blurb": "A Telegram bot that logs meals and calories from a photo or a sentence."
+  },
+  {
+   "name": "JosQoS",
+   "tag": "Mobile",
+   "url": "",
+   "repo": "https://github.com/fohlarbee/josqos",
+   "blurb": "An Expo app that measures 4G vs 5G quality of service around Jos for a final-year study."
+  },
+  {
+   "name": "mac-keyboard-backlight",
+   "tag": "macOS",
+   "url": "",
+   "repo": "https://github.com/fohlarbee/mac-keyboard-backlight",
+   "blurb": "One C file that controls the MacBook keyboard backlight. Shipped on Christmas Day."
+  }
+ ],
+ "milestones": [
+  {
+   "date": "2026-09-26",
+   "title": "Started JosQoS",
+   "detail": "Measuring 4G vs 5G around Jos."
+  },
+  {
+   "date": "2026-10-24",
+   "title": "First commit on Ciniki",
+   "detail": "A chat agent for Solana DeFi."
+  },
+  {
+   "date": "2026-11-08",
+   "title": "Ciniki goes open source",
+   "detail": "MIT licence and security hardening before launch."
+  },
+  {
+   "date": "2026-11-16",
+   "title": "TrailGuard and weighttrack",
+   "detail": "Two weekend builds on the same day."
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Ohùn begins",
+   "detail": "Fake-voice detection for Nigerian languages."
+  },
+  {
+   "date": "2026-12-08",
+   "title": "ohun-001 released",
+   "detail": "The baseline: 26.1% EER on clean audio."
+  },
+  {
+   "date": "2026-12-13",
+   "title": "ohun-002 and the API go live",
+   "detail": "9.8% EER, served from the cloud."
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Skill Passport",
+   "detail": "OpenClaw Challenge entry, audits skills in a sandbox."
+  },
+  {
+   "date": "2026-12-21",
+   "title": "ohun-003.1 released",
+   "detail": "2.8% EER clean, 6.1% on phone audio."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "mac-keyboard-backlight",
+   "detail": "A Christmas Day ship."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Sealed this archive on Solana mainnet, through Ciniki",
+   "detail": "My own wallet signed it, so 2027 me can't rewrite 2026."
+  }
+ ],
+ "ciniki": {
+  "tagline": "Sealed by the agent I built this year.",
+  "story": "Ciniki means \"trade\" in Hausa. It's an AI agent that does Solana DeFi from plain chat: swaps through Jupiter, staking, lending, DCA. It never holds your keys. The server only builds an unsigned transaction, and your own wallet signs it. This archive was sealed the same way: I asked Ciniki to seal it, and my wallet signed the memo on mainnet.",
+  "stats": [
+   {
+    "v": "31",
+    "k": "commits, 24 Oct – 3 Dec"
+   },
+   {
+    "v": "26.5k",
+    "k": "lines written"
+   },
+   {
+    "v": "18",
+    "k": "tools the agent can call"
+   },
+   {
+    "v": "0",
+    "k": "private keys it ever holds"
+   }
+  ],
+  "txs": [
+   {
+    "label": "Liquid stake: 0.002 SOL → JitoSOL",
+    "signature": "2y462b1pSeMfYbCPwF5Nmy1C5Uwt5xcQwjtzFA3NoTSHdqgqsW9xvdWQS8zCUtZkE3dang4P4KGL8QihYVs5qLDY"
+   }
+  ]
+ }
+}
